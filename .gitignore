@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.ipynb_checkpoints/
+ASOC_Final_SC_OF_Results/
+ASOC_Final_SC_OF_Results.zip
+*.log
